@@ -1,5 +1,87 @@
 # Routing Mux Bits
+.mux DIA_IOLOGIC
+JDIA F0B8
+
+.mux DIB_IOLOGIC
+JDIB F0B20
+
+.mux JDIA
+INDDA_IOLOGIC F0B8
+
+.mux JDIB
+INDDB_IOLOGIC F0B20
+
+.mux N1_JQ0
+JDIA F0B8
+
+.mux N1_JQ1
+JDIB F0B20
+
 
 # Non-Routing Configuration
 
 # Fixed Connections
+.fixed_conn G_INRDA_PIO G_INRD
+
+.fixed_conn G_INRDB_PIO G_INRD
+
+.fixed_conn G_PGA_PIO G_PG
+
+.fixed_conn G_PGB_PIO G_PG
+
+.fixed_conn IOLDOA_PIO IOLDOA_IOLOGIC
+
+.fixed_conn IOLDOB_PIO IOLDOB_IOLOGIC
+
+.fixed_conn IOLTOA_PIO IOLTOA_IOLOGIC
+
+.fixed_conn IOLTOB_PIO IOLTOB_IOLOGIC
+
+.fixed_conn JCEB_IOLOGIC N1_JCE1
+
+.fixed_conn JCLKB_IOLOGIC N1_JCLK1
+
+.fixed_conn JDIA JPADDIA_PIO
+
+.fixed_conn JDIB JPADDIB_PIO
+
+.fixed_conn JLSRB_IOLOGIC N1_JLSR1
+
+.fixed_conn JONEGB_IOLOGIC N1_JB1
+
+.fixed_conn JOPOSB_IOLOGIC N1_JA1
+
+.fixed_conn JPADDOA N1_JA0
+
+.fixed_conn JPADDOB N1_JA1
+
+.fixed_conn JPADDOB N6W8_JSPIMOSIO_EFB
+
+.fixed_conn JPADDTA N1_JC0
+
+.fixed_conn JPADDTB N1_JC1
+
+.fixed_conn JPADDTB N6W8_JSPIMOSIEN_EFB
+
+.fixed_conn JTSB_IOLOGIC N1_JC1
+
+.fixed_conn N1_JF1 JINB_IOLOGIC
+
+.fixed_conn N1_JF5 JIPB_IOLOGIC
+
+.fixed_conn N6W8_JSPIMOSII_EFB JPADDIB_PIO
+
+.fixed_conn N6W8_JUFMSN_EFB JPADDIA_PIO
+
+.fixed_conn PADDIA_IOLOGIC JPADDIA_PIO
+
+.fixed_conn PADDIB_IOLOGIC JPADDIB_PIO
+
+.fixed_conn PADDOA_PIO JPADDOA
+
+.fixed_conn PADDOB_PIO JPADDOB
+
+.fixed_conn PADDTA_PIO JPADDTA
+
+.fixed_conn PADDTB_PIO JPADDTB
+

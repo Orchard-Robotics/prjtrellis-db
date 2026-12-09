@@ -1,5 +1,173 @@
 # Routing Mux Bits
+.mux DIA_IOLOGIC
+JDIA F2B9
+
+.mux DIB_IOLOGIC
+JDIB F2B21
+
+.mux DIC_IOLOGIC
+JDIC F2B33
+
+.mux DID_IOLOGIC
+JDID F2B45
+
+.mux JDIA
+INDDA_IOLOGIC F2B9
+
+.mux JDIB
+INDDB_IOLOGIC F2B21
+
+.mux JDIC
+INDDC_IOLOGIC F2B33
+
+.mux JDID
+INDDD_IOLOGIC F2B45
+
+.mux S1_JQ0
+JDIA F2B9
+
+.mux S1_JQ1
+JDIB F2B21
+
+.mux S1_JQ2
+JDIC F2B33
+
+.mux S1_JQ3
+JDID F2B45
+
 
 # Non-Routing Configuration
 
 # Fixed Connections
+.fixed_conn G_INRDA_PIO G_INRD
+
+.fixed_conn G_INRDB_PIO G_INRD
+
+.fixed_conn G_INRDC_PIO G_INRD
+
+.fixed_conn G_INRDD_PIO G_INRD
+
+.fixed_conn G_PGA_PIO G_PG
+
+.fixed_conn G_PGB_PIO G_PG
+
+.fixed_conn G_PGC_PIO G_PG
+
+.fixed_conn G_PGD_PIO G_PG
+
+.fixed_conn IOLDOA_PIO IOLDOA_IOLOGIC
+
+.fixed_conn IOLDOB_PIO IOLDOB_IOLOGIC
+
+.fixed_conn IOLDOC_PIO IOLDOC_IOLOGIC
+
+.fixed_conn IOLDOD_PIO IOLDOD_IOLOGIC
+
+.fixed_conn IOLTOA_PIO IOLTOA_IOLOGIC
+
+.fixed_conn IOLTOB_PIO IOLTOB_IOLOGIC
+
+.fixed_conn IOLTOC_PIO IOLTOC_IOLOGIC
+
+.fixed_conn IOLTOD_PIO IOLTOD_IOLOGIC
+
+.fixed_conn JCEB_IOLOGIC S1_JCE1
+
+.fixed_conn JCED_IOLOGIC S1_JCE3
+
+.fixed_conn JCLKB_IOLOGIC S1_JCLK1
+
+.fixed_conn JCLKD_IOLOGIC S1_JCLK3
+
+.fixed_conn JDIA JPADDIA_PIO
+
+.fixed_conn JDIB JPADDIB_PIO
+
+.fixed_conn JDIC JPADDIC_PIO
+
+.fixed_conn JDID JPADDID_PIO
+
+.fixed_conn JLSRB_IOLOGIC S1_JLSR1
+
+.fixed_conn JLSRD_IOLOGIC S1_JLSR3
+
+.fixed_conn JONEGB_IOLOGIC S1_JB1
+
+.fixed_conn JONEGD_IOLOGIC S1_JB3
+
+.fixed_conn JOPOSB_IOLOGIC S1_JA1
+
+.fixed_conn JOPOSD_IOLOGIC S1_JA3
+
+.fixed_conn JPADDOA S1_JA0
+
+.fixed_conn JPADDOB S1_JA1
+
+.fixed_conn JPADDOC S1W5_JTDO_JTAG
+
+.fixed_conn JPADDOC S1_JA2
+
+.fixed_conn JPADDOD S1_JA3
+
+.fixed_conn JPADDTA S1_JC0
+
+.fixed_conn JPADDTB S1_JC1
+
+.fixed_conn JPADDTC S1_JC2
+
+.fixed_conn JPADDTD S1_JC3
+
+.fixed_conn JTSB_IOLOGIC S1_JC1
+
+.fixed_conn JTSD_IOLOGIC S1_JC3
+
+.fixed_conn PADDIA_IOLOGIC JPADDIA_PIO
+
+.fixed_conn PADDIB_IOLOGIC JPADDIB_PIO
+
+.fixed_conn PADDIC_IOLOGIC JPADDIC_PIO
+
+.fixed_conn PADDID_IOLOGIC JPADDID_PIO
+
+.fixed_conn PADDOA_PIO JPADDOA
+
+.fixed_conn PADDOB_PIO JPADDOB
+
+.fixed_conn PADDOC_PIO JPADDOC
+
+.fixed_conn PADDOD_PIO JPADDOD
+
+.fixed_conn PADDTA_PIO JPADDTA
+
+.fixed_conn PADDTB_PIO JPADDTB
+
+.fixed_conn PADDTC_PIO JPADDTC
+
+.fixed_conn PADDTD_PIO JPADDTD
+
+.fixed_conn S1W5_JTDI_JTAG JPADDID_PIO
+
+.fixed_conn S1_JF1 JINB_IOLOGIC
+
+.fixed_conn S1_JF3 JIND_IOLOGIC
+
+.fixed_conn S1_JF5 JIPB_IOLOGIC
+
+.fixed_conn S1_JF7 JIPD_IOLOGIC
+
+.fixed_conn S1_V01N0000 S1_NORTHKEEP
+
+.fixed_conn S1_V01N0001 S1_SOUTHKEEP
+
+.fixed_conn S1_V01N0100 S1_NORTHKEEP
+
+.fixed_conn S1_V01N0101 S1_SOUTHKEEP
+
+.fixed_conn S1_V01S0000 S1_SOUTHKEEP
+
+.fixed_conn S1_V01S0001 S1_NORTHKEEP
+
+.fixed_conn S1_V01S0100 S1_SOUTHKEEP
+
+.fixed_conn S1_V01S0101 S1_NORTHKEEP
+
